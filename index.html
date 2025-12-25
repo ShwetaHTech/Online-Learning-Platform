@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify | Interactive Learning Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>Learnify</h1>
+            <span class="badge">Student Edition</span>
+        </div>
+        <nav>
+            <p>Welcome back, Learner!</p>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="hero-section">
+            <h2>Start Your Learning Journey</h2>
+            <div class="courses">
+                <div class="card" onclick="playVideo('HTML Basics', 'HD13eq_Pmp8')">
+                    <div class="icon">🌐</div>
+                    <h3>HTML Basics</h3>
+                    <p>Master web structure</p>
+                    <button>Watch Lesson</button>
+                </div>
+                <div class="card" onclick="playVideo('CSS Fundamentals', 'OXGznpKZ_sA')">
+                    <div class="icon">🎨</div>
+                    <h3>CSS Design</h3>
+                    <p>Style beautiful sites</p>
+                    <button>Watch Lesson</button>
+                </div>
+                <div class="card" onclick="playVideo('JavaScript', 'W6NZfCO5SIk')">
+                    <div class="icon">⚡</div>
+                    <h3>JavaScript</h3>
+                    <p>Add interactivity</p>
+                    <button>Watch Lesson</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-player">
+            <h2 id="video-title">Select a course to start</h2>
+            <div class="iframe-container">
+                <iframe id="main-video" src="https://www.youtube.com/embed/HD13eq_Pmp8" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="interactive-area">
+            <div class="quiz-box">
+                <h2>Knowledge Check</h2>
+                <div id="quiz-container">
+                    <p id="question">What does HTML stand for?</p>
+                    <div class="options">
+                        <button class="opt-btn" onclick="checkAnswer(false)">High Text Machine Lang</button>
+                        <button class="opt-btn" onclick="checkAnswer(true)">Hyper Text Markup Lang</button>
+                        <button class="opt-btn" onclick="checkAnswer(false)">Hyper Tool Multi Lang</button>
+                    </div>
+                    <p id="feedback"></p>
+                </div>
+            </div>
+
+            <div class="progress-box">
+                <h2>Learning Progress</h2>
+                <div class="progress-stats">
+                    <p>Overall Completion</p>
+                    <span id="percent-text">40%</span>
+                </div>
+                <div class="bar">
+                    <div class="fill" style="width: 40%;"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 Learnify Portal | Developed for Web Development Internship</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
